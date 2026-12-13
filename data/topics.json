@@ -555,7 +555,17 @@
       "status": "财经背景线索；未验证原始报道，不是视频或已证实的投资建议"
     }
   ],
-  "errors": [],
-  "data_stale": false,
-  "coverage": "理财投资与财经背景线索，需核对来源；不以搜索词直接决定分类"
+  "errors": [
+    "HTTPError: HTTP Error 503: Service Unavailable",
+    "HTTPError: HTTP Error 503: Service Unavailable",
+    "HTTPError: HTTP Error 503: Service Unavailable",
+    "HTTPError: HTTP Error 503: Service Unavailable",
+    "HTTPError: HTTP Error 503: Service Unavailable",
+    "HTTPError: HTTP Error 503: Service Unavailable",
+    "HTTPError: HTTP Error 503: Service Unavailable",
+    "HTTPError: HTTP Error 503: Service Unavailable"
+  ],
+  "data_stale": true,
+  "coverage": "理财投资与财经背景线索，需核对来源；不以搜索词直接决定分类",
+  "last_attempt_at": "2026-12-13T14:28:10.896787+00:00"
 }
